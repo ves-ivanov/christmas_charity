@@ -1,5 +1,15 @@
 # Part 4: Assembly-Line Build Guides
 
+## Visual kit
+| What | File |
+|---|---|
+| Printable true-scale templates (A4, print at 100% / "Actual size") | [images/templates-A4-print.pdf](images/templates-A4-print.pdf) |
+| Workshop station layout | below |
+| Picture guides per product | in each product section |
+| PNG versions for slides / printing | [images/png/](images/png/) |
+
+![Workshop layout: 4 stations](images/workshop-stations.svg)
+
 ## Safety rules for every station
 - **Hot glue guns and craft knives: adults only.** Glue guns sit on a silicone mat or ceramic tile at an "adult zone" table edge, away from where kids reach across.
 - Kids use **safety scissors** (ages 6–8) or regular school scissors (ages 9–12).
@@ -27,6 +37,8 @@ Work in **batches of 10 per step**: finish step 1 for all 10 units before step 2
 |---|---|
 | Cut 5 cm card donuts and 2 cm tube rings · wrap pom-poms and cuffs · wind yarn around cones · fluff/comb roving · draw "JOY" penguin badges · fill rice into bases with funnel · write tags | Cut pom-poms free and tie them tightly · all hot glue (yarn start/end, cuff, beard, nose, pin, base) · trim pom-poms round · knot hanging loops |
 
+![Gnome: 8 picture steps](images/p1-gnome-steps.svg)
+
 **Assembly-line workflow (10 units)**
 1. **Prep (Station A):** cut 20 card donuts (5 cm outer / 2 cm hole), 10 × 2 cm rings from toilet-roll tubes, 10 × 30 mm white felt discs, 10 × 8 × 15 cm felt rectangles (bases).
 2. **Pom-poms (B):** kids wrap ~90 turns of red yarn on each donut pair. An adult cuts, ties tightly with a 25 cm jute tail (that becomes the hanging loop) and trims to 4 cm.
@@ -43,9 +55,17 @@ Work in **batches of 10 per step**: finish step 1 for all 10 units before step 2
 
 ---
 
+## Mini pom-poms (used by P2–P5)
+
+![Fork pom-pom method in 4 steps](images/fork-pompom-steps.svg)
+
+---
+
 ## P2: Mini Pine-Cone Gnome Ornament
 
-**Tools:** hot-glue gun, safety scissors, hat template (semicircle radius 8 cm, cut in 3 → 3 cone hats), fork (mini pom-poms), baking tray (cleaning foraged cones).
+![Pine-cone gnome: 4 picture steps](images/p2-pinecone-gnome-steps.svg)
+
+**Tools:** hot-glue gun, safety scissors, hat template (100° wedge, r = 65 mm, on templates page 1), fork (mini pom-poms), baking tray (cleaning foraged cones).
 
 | Kid tasks | Adult tasks |
 |---|---|
@@ -63,6 +83,8 @@ Work in **batches of 10 per step**: finish step 1 for all 10 units before step 2
 ---
 
 ## P3: Jute-Wrapped Mini Christmas Tree
+
+![Jute tree: 4 picture steps](images/p3-jute-tree-steps.svg)
 
 **Tools:** hot-glue gun, PVA (white school) glue + brushes, safety scissors, fork (pom-poms), 7 cm circle template.
 
@@ -84,6 +106,8 @@ Work in **batches of 10 per step**: finish step 1 for all 10 units before step 2
 
 ## P4: Wooden Bead & Pom-Pom Garland
 
+![Garland pattern card + details](images/p4-garland-pattern.svg)
+
 **Tools:** safety scissors, tape, fork, star template (6 cm), hot-glue gun (adult only for the stars).
 
 | Kid tasks | Adult tasks |
@@ -102,6 +126,8 @@ Work in **batches of 10 per step**: finish step 1 for all 10 units before step 2
 ---
 
 ## P5: Felt Mini Stocking
+
+![Felt stocking: 4 picture steps](images/p5-stocking-steps.svg)
 
 **Tools:** stocking template (12 cm tall, 7 cm wide at the foot), single-hole paper punch, safety scissors, tape (yarn "needle"), hot-glue gun (adult), pens.
 
@@ -130,3 +156,28 @@ Work in **batches of 10 per step**: finish step 1 for all 10 units before step 2
 | 11:15–12:45 | P1 hats, cuffs, beards (20) | P3 finishing · P5 lacing (30) |
 | 12:45–13:30 | P2 assembly (30) | P1 finishing: noses, pins, bases |
 | 13:30–14:00 | Tidy, glue sets overnight | QC, tagging, bagging, pricing |
+
+---
+
+## Templates (true scale)
+
+Print [images/templates-A4-print.pdf](images/templates-A4-print.pdf) at **100% / "Actual size"**, then check that the scale bar measures exactly 50 mm. Copy the shapes onto cereal-box card so kids can trace them many times.
+
+| Page 1: pom-pom donuts, pin discs, mini-gnome hat, tree base, garland star, cuff-ring guide | Page 2: stocking with punch holes, stocking cuff, gnome base |
+|---|---|
+| ![Templates page 1](images/png/templates-page1.png) | ![Templates page 2](images/png/templates-page2.png) |
+
+## Photo references (real photos & video tutorials)
+
+The illustrations above show *our* versions. To see real photos of very similar crafts before the workshop, these tutorials came up in a web search (2026-12-03). They are third-party English-language blogs; we only use them for visual reference, not for materials or prices.
+
+| Technique | Tutorial |
+|---|---|
+| Cardboard-donut pom-pom (P1) | [Red Ted Art: DIY cardboard pom-pom maker](https://www.redtedart.com/how-to-make-a-yarn-pom-pom-with-cardboard-discs/) · [DLTK: pom-poms for kids](https://dltk-kids.com/crafts/miscellaneous/mpompom.htm) |
+| Cone gnome with beard & bead nose (P1) | [Ruffles and Rain Boots: cone gnome](https://rufflesandrainboots.com/how-to-make-a-gnome-cone-gnome/) · [Ruffles and Rain Boots: beginner cone gnome](https://rufflesandrainboots.com/beginner-cone-gnome-tutorial/) |
+| Pine-cone gnome (P2) | [Ruffles and Rain Boots: pinecone gnomes with pattern](https://rufflesandrainboots.com/diy-pinecone-gnomes/) · [One Little Project: pinecone gnome](https://onelittleproject.com/wprm_print/how-to-make-a-pinecone-gnome) |
+| Jute/twine-wrapped cone tree (P3) | [Vaessen Creative: festive jute tree](https://www.vaessen-creative.com/diy/festive-jute-christmas-tree) · [Laura Radniecki: rope, jute & yarn trees](https://www.lauraradniecki.com/wprm_print/how-to-make-diy-christmas-trees-with-rope-jute-twine-and-yarn) · [One Little Project: string tree](https://onelittleproject.com/string-christmas-tree/) |
+| Bead & pom-pom garland (P4) | [Tater Tots and Jello: wood bead & pom-pom garland](https://tatertotsandjello.com/farmhouse-wood-bead-and-pom-pom-garland/) · [KiwiCo: wood bead garland](https://www.kiwico.com/diy/art-creativity/quick-easy-crafts/wood-bead-garland) |
+| Laced stocking (P5) | [DLTK: lacing stocking craft](https://dltk-holidays.com/xmas/mlacing.htm) · [All Kids Network: lacing stocking](https://www.allkidsnetwork.com/crafts/christmas/lacing-stocking-craft.asp) · [Childhood101: felt stocking with kids](https://childhood101.com/felt-christmas-stocking-craft/) |
+
+> **Real photos for the booth:** build one prototype of each product first and photograph it on the jute runner. Use those photos on the booth sign, in the school newsletter and in place of the **[PHOTO]** markers in the deck.

@@ -2,11 +2,15 @@
 
 Five products built from **one shared material kit**: red yarn, natural wooden beads, white merino roving, felt, jute twine, styrofoam cones and hot glue. Every source link is in [sources.md](sources.md).
 
+![The five bazaar products](images/lineup.svg)
+
 > The issue mentions an attached reference photo, but no image was attached. The gnome spec below follows the written description in the issue exactly.
 
 ---
 
 ## Product 1: Anchor Product, the Scandinavian Reference Gnome (~22–24 cm)
+
+![Gnome anatomy with every part labelled, plus the two display versions](images/p1-gnome-anatomy.svg)
 
 | Feature | Spec | How we make it in batches |
 |---|---|---|
@@ -24,6 +28,8 @@ Five products built from **one shared material kit**: red yarn, natural wooden b
 ---
 
 ## Part 2: Four Extra High-Margin Products
+
+Step-by-step picture guides for each product are in [03-build-guides.md](03-build-guides.md).
 
 | # | Product | Why it fits | Material overlap with P1 | Material cost | Price | Build time/unit |
 |---|---|---|---|---|---|---|

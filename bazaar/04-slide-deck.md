@@ -8,6 +8,10 @@
 
 **Layout:** full-bleed hero photo of all 5 products on a jute runner (left 60%). Title block on the right.
 
+**Visual:** `images/png/lineup.png` (use it until you have real prototype photos)
+
+![](images/lineup.svg)
+
 - **Title:** *Handmade by Our Kids: Christmas Charity Bazaar 2026*
 - **Subtitle:** 5 products · 1 shared material kit · ~115 handmade pieces
 - **Big number callout (crimson):** **€400 net goal** (stretch goal: €537)
@@ -20,6 +24,10 @@
 ## Slide 2: Product 1 Deep Dive: The Scandinavian Gnome
 
 **Layout:** left, large **[PHOTO]** of the finished gnome. Right, an exploded-view diagram with callout lines to each part.
+
+**Visual:** `images/png/p1-gnome-anatomy.png`
+
+![](images/p1-gnome-anatomy.svg)
 
 | Part | Spec |
 |---|---|
@@ -40,6 +48,8 @@
 
 **Layout:** two equal cards side by side, each with a **[PHOTO]** on top and a kid-friendliness meter (1–5 ✋) below.
 
+**Visuals:** final panel of `images/png/p2-pinecone-gnome-steps.png` and `images/png/p3-jute-tree-steps.png` (or crop from `lineup.png`)
+
 | | 🌲 **P2 Mini Pine-Cone Gnome** | 🎄 **P3 Jute-Wrapped Mini Tree** |
 |---|---|---|
 | Concept | 8 cm ornament: pine cone + felt hat + beard + bead nose | 15 cm rustic tree: jute-wrapped cone, red pom-poms, wood star |
@@ -54,6 +64,8 @@
 ## Slide 4: Products 4 & 5 Showcase
 
 **Layout:** same two-card template as slide 3.
+
+**Visuals:** `images/png/p4-garland-pattern.png` (pattern strip) and the final panel of `images/png/p5-stocking-steps.png`
 
 | | 📿 **P4 Wooden Bead & Pom-Pom Garland** | 🧦 **P5 Felt Mini Stocking** |
 |---|---|---|
@@ -107,6 +119,10 @@
 
 **Layout:** a 4-column swim-lane diagram, one column per station, with kid icons on stations A, B and D and adult icons on station C.
 
+**Visual:** `images/png/workshop-stations.png`
+
+![](images/workshop-stations.svg)
+
 | A · Cut & Prep (kids 9–12) | B · Wrap & Thread (kids 6–12) | C · Glue & Assemble (**adults only**) | D · Finish & Pack (kids 6–12) |
 |---|---|---|---|
 | Trace templates, cut felt, card rings | Pom-poms, yarn/jute wrapping, bead threading, stocking lacing | All hot glue, knife cuts, knots, cone-baking | Draw JOY pins, write tags, bag, price |
@@ -122,6 +138,10 @@
 ## Slide 8: Booth Merchandising, Bundling & Pricing Strategy
 
 **Layout:** a top-down booth sketch on the left, a three-tier bundle "price ladder" on the right.
+
+**Visual:** `images/png/booth-layout.png`
+
+![](images/booth-layout.svg)
 
 **Booth layout**
 - **Back, raised (crates/boxes):** gnome "family" in 3 heights, as eye-catcher and photo spot
